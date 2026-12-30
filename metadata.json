@@ -1,0 +1,8 @@
+{
+  "name": "Remix EUGINE PHOTO AND VIDEO EDITOR",
+  "description": "AI-assisted image and video editing studio with real-time color grading, timeline trimming, overlays, masking, and local export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
